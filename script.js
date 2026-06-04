@@ -773,7 +773,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 } else {
                     // Error de red o del servidor
                     hideTypingIndicator();
-                    addMessage('Error de conexión. Asegurate de que el servidor esté corriendo en el puerto 3000.', 'error');
+                    addMessage('Error de conexión. No se pudo conectar con el servidor.', 'error');
                     console.error('Chat error:', error);
                 }
             } finally {
