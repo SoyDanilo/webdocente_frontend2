@@ -480,7 +480,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // Si no está configurado, usa http://localhost:3000 como fallback.
     // En producción, cambiar el atributo en el HTML o setearlo con JS antes de cargar.
     const chatWidget = document.getElementById('chatWidget');
-    const API_URL = chatWidget?.dataset?.apiUrl || 'http://localhost:3000';
+    const API_URL = chatWidget?.dataset?.apiUrl || 'https://webdocente-backend.onrender.com';
 
     // ---- DOM REFERENCES (Referencias a elementos del DOM) ----
     const chatToggleBtn = document.getElementById('chatToggleBtn'); // Botón flotante
